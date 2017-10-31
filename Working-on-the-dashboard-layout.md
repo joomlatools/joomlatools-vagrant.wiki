@@ -6,15 +6,15 @@ If you just want to edit the styling of the dashboard files, it can be too compl
 * Go to the www directory on your host computer (from inside the directory where you ran *vagrant up*): `cd www`
 * Clone the entire repository: `git clone git@github.com:joomlatools/joomlatools-vagrant.git`
 * Browse to the cloned dashboard file at [joomla.box/joomlatools-vagrant/puppet/modules/scripts/files/scripts/dashboard/](http://joomla.box/joomlatools-vagrant/puppet/modules/scripts/files/scripts/dashboard/)
-* You can find all the dashboard related files in this directory: `cd joomlatools-vagrant/puppet/modules/scripts/files/scripts/dashboard/`
+* You can find all the dashboard related files in this directory: `cd joomlatools-vagrant/puppet/modules/scripts/files/scripts/`
 
 ## Symlink (optional)
 
 To replace the box's dashboard with the clone you are working on, you need to replace the original directory with a symlink to the directory we created above:
 
 * `vagrant ssh` 
-* `mv ~/scripts/dashboard ~/scripts/dashboard-backup`
-* `ln -s /var/www/joomlatools-vagrant/puppet/modules/scripts/files/scripts/dashboard ~/scripts/dashboard`
+* `mv ~/scripts/ ~/scripts-backup`
+* `ln -s /var/www/joomlatools-vagrant/puppet/modules/scripts/files/scripts ~/scripts`
 
 When done, simply commit and push again. The changes will be included automatically on the next build.
 
