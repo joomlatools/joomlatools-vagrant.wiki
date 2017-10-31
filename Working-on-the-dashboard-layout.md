@@ -14,7 +14,7 @@ To replace the box's dashboard with the clone you are working on, you need to re
 
 * `vagrant ssh` 
 * `mv ~/scripts/ ~/scripts-backup`
-* `ln -s /var/www/joomlatools-vagrant/puppet/modules/custom/profiles/files/box/cli/scripts ~/scripts`
+* `ln -s /var/www/joomlatools-vagrant/puppet/modules/custom/profiles/files/box/scripts ~/scripts`
 
 When done, simply commit and push again. The changes will be included automatically on the next build.
 
