@@ -5,8 +5,8 @@ If you just want to edit the styling of the dashboard files, it can be too compl
 * Setup the [joomlatools-vagrant](https://github.com/joomlatools/joomla-vagrant) box if you haven't already
 * Go to the www directory on your host computer (from inside the directory where you ran *vagrant up*): `cd www`
 * Clone the entire repository: `git clone git@github.com:joomlatools/joomlatools-vagrant.git`
-* Browse to the cloned dashboard file at [joomla.box/joomlatools-vagrant/puppet/modules/scripts/files/scripts/dashboard/](http://joomla.box/joomlatools-vagrant/puppet/modules/scripts/files/scripts/dashboard/)
-* You can find all the dashboard related files in this directory: `cd joomlatools-vagrant/puppet/modules/scripts/files/scripts/`
+* Browse to the cloned dashboard file at [joomla.box/joomlatools-vagrant/puppet/modules/custom/profiles/files/box/scripts/](http://joomla.box/joomlatools-vagrant/puppet/modules/custom/profiles/files/box/scripts/)
+* You can find all the dashboard related files in this directory: `cd joomlatools-vagrant/puppet/modules/custom/profiles/files/box/scripts/`
 
 ## Symlink (optional)
 
